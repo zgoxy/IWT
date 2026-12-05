@@ -1,0 +1,9 @@
+PRACTICAL 12:-
+
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Concepts Covered:
+- Using element, class (.), and ID (#) selectors
+- Attribute selectors (like target="_blank") and child combinators
+- CSS specificity hierarchy (ID overriding class and tag selectors)
+- Font inheritance from parent body container

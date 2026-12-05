@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Animation &amp; Transitions</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 30px; }
+
+    /* Keyframe Animation */
+    @keyframes blink {
+      0% { opacity: 1; }
+      50% { opacity: 0.4; }
+      100% { opacity: 1; }
+    }
+    .badge {
+      display: inline-block;
+      background: red;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 4px;
+      animation: blink 1.5s infinite;
+      margin-bottom: 20px;
+    }
+
+    /* Card Transition and Transform */
+    .box {
+      width: 220px;
+      margin: 0 auto;
+      padding: 15px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      transition: transform 0.3s ease;
+    }
+    .box:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="badge">Live Evaluation</div>
+  <div class="box">
+    <h3>Hover Card</h3>
+    <p>Card enlarges smoothly using CSS transform and transition.</p>
+  </div>
+</body>
+</html>

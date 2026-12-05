@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Model Card</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f1f5f9; padding: 30px; }
+    
+    .card {
+      width: 280px;
+      margin: 20px auto;
+      padding: 15px;
+      background: white;
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+    .price { font-size: 18px; font-weight: bold; color: green; margin: 10px 0; }
+    button {
+      width: 100%;
+      padding: 8px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h3>IWT Study Kit</h3>
+    <p>Complete notes and practice problems for Sem 1 web technologies.</p>
+    <div class="price">&#8377;499/-</div>
+    <button>Buy Now</button>
+  </div>
+</body>
+</html>

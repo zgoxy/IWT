@@ -1,0 +1,9 @@
+PRACTICAL 7:-
+
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Concepts Covered:
+- Form field validation using the required attribute
+- RegEx pattern matching for roll numbers and names
+- Setting character limits with minlength and maxlength
+- Specific input types: email, date picker, and number range (min/max)

@@ -1,0 +1,9 @@
+PRACTICAL 24:-
+
+Aim: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Concepts Covered:
+- Combining HTML5 semantics, custom CSS, and Bootstrap components
+- Building a full student portfolio layout with navbar, hero section, and project cards
+- Ensuring mobile responsiveness and testing cross-browser display
+- Deploying the finished mini-project static site on GitHub Pages

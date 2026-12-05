@@ -1,0 +1,9 @@
+PRACTICAL 8:-
+
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Concepts Covered:
+- SEO meta tags (viewport, description, keywords, author)
+- Setting browser tab title and adding a favicon link
+- Semantic structure using main, section, and article
+- Proper heading hierarchy for search engines

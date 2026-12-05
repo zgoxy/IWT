@@ -1,0 +1,9 @@
+PRACTICAL 17:-
+
+Aim: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Concepts Covered:
+- Smooth hover animations using CSS transition
+- Scaling elements slightly with transform: scale(1.05)
+- Defining keyframe animations using @keyframes
+- Looping a blinking notification badge using infinite animation

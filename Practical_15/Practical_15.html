@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus News</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #1e3a8a; color: white; padding: 2vh; text-align: center; }
+    
+    .news-box {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 15px;
+    }
+    article { border: 1px solid #ccc; padding: 12px; border-radius: 4px; }
+
+    /* Tablet and Desktop Breakpoint */
+    @media (min-width: 600px) {
+      .news-box { flex-direction: row; }
+      article { flex: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Campus News Daily</h1>
+  </header>
+  <div class="news-box">
+    <article>
+      <h3>TechFest 2026</h3>
+      <p>Registrations open for web dev hackathon.</p>
+    </article>
+    <article>
+      <h3>Sports Day</h3>
+      <p>Inter-department tournaments start Friday.</p>
+    </article>
+    <article>
+      <h3>Exam Notice</h3>
+      <p>End sem datesheet declared on portal.</p>
+    </article>
+  </div>
+</body>
+</html>

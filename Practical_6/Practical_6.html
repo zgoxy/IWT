@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h2>Student Registration Form</h2>
+  <form action="#" method="POST">
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Gourav Kumar"><br><br>
+
+    <label for="pwd">Password:</label><br>
+    <input type="password" id="pwd" name="pwd"><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" id="m" name="gender" value="Male">
+    <label for="m">Male</label>
+    <input type="radio" id="f" name="gender" value="Female">
+    <label for="f">Female</label><br><br>
+
+    <label>Skills:</label>
+    <input type="checkbox" id="c" name="skills" value="C">
+    <label for="c">C</label>
+    <input type="checkbox" id="html" name="skills" value="HTML">
+    <label for="html">HTML5</label>
+    <input type="checkbox" id="css" name="skills" value="CSS">
+    <label for="css">CSS3</label><br><br>
+
+    <label for="branch">Select Branch:</label>
+    <select id="branch" name="branch">
+      <option value="cse">CSE (Core)</option>
+      <option value="ai">CSE (AI)</option>
+      <option value="ece">ECE</option>
+    </select><br><br>
+
+    <label for="addr">Address:</label><br>
+    <textarea id="addr" name="addr" rows="3" cols="35" placeholder="Enter your hostel / home address"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

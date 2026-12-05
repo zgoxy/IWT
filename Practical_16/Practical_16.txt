@@ -1,0 +1,8 @@
+PRACTICAL 16:-
+
+Aim: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Concepts Covered:
+- Pseudo-classes: :hover effect on buttons and :nth-child(even) on lists
+- Pseudo-elements: ::before and ::after
+- Adding dynamic badges and prefixes using the CSS content property

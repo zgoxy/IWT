@@ -1,0 +1,9 @@
+PRACTICAL 2:-
+
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Concepts Covered:
+- Basic HTML5 boilerplate structure (DOCTYPE, html, head, body)
+- Headings (h1, h2, h3) and paragraph (p) tags
+- Text formatting using strong, em, and mark
+- Creating links with the anchor tag and mailto links

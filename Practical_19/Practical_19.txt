@@ -1,0 +1,9 @@
+PRACTICAL 19:-
+
+Aim: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Concepts Covered:
+- Bootstrap responsive navigation bar (navbar, navbar-expand-lg, navbar-dark)
+- Grouping student info into Bootstrap cards
+- Styling forms and controls with form-control and form-label
+- Primary and success action buttons (btn-primary, btn-success)

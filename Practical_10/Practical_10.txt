@@ -1,0 +1,9 @@
+PRACTICAL 10:-
+
+Aim: Improve the college/student webpage by implementing semantic HTML5 elements, meaningful labels, alternative text for images, accessible form controls, keyboardfriendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Concepts Covered:
+- Skip to content accessibility links for keyboard users
+- ARIA attributes (aria-label, aria-describedby)
+- Explicit form labeling connecting label "for" with input "id"
+- High contrast colors and visual focus outlines for accessibility

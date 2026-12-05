@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes &amp; Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+
+    /* Pseudo-element ::before */
+    h2::before {
+      content: "[#] ";
+      color: #2563eb;
+    }
+
+    /* Pseudo-element ::after */
+    .tag::after {
+      content: " - NEW";
+      color: red;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    /* Pseudo-class :hover & :nth-child */
+    li:nth-child(even) { background: #f1f5f9; }
+    li { padding: 6px; }
+
+    button:hover {
+      background: #1e3a8a;
+      color: white;
+    }
+    button { padding: 8px 14px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h2>Web Tech Topics</h2>
+  <ul>
+    <li>HTML5 Structure</li>
+    <li class="tag">CSS Selectors</li>
+    <li>Box Model</li>
+  </ul>
+  <button>Hover Me</button>
+</body>
+</html>

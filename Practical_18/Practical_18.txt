@@ -1,0 +1,8 @@
+PRACTICAL 18:-
+
+Aim: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Concepts Covered:
+- Linking Bootstrap 5 CSS via CDN
+- 12-column responsive grid system (container, row, col-12, col-md-4)
+- Utility classes for spacing, borders, background, and alignment (p-3, bg-light, text-center)

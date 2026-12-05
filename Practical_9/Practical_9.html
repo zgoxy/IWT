@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f9; }
+    nav { background: #1e3a8a; padding: 12px 20px; }
+    nav a { color: white; text-decoration: none; margin-right: 18px; font-weight: bold; }
+    .box { max-width: 650px; margin: 25px auto; background: white; padding: 20px; border-radius: 6px; }
+    .msg { background: #dcfce7; color: #166534; padding: 10px; border-left: 4px solid #22c55e; margin-bottom: 15px; }
+    .btn { background: #1e3a8a; color: white; padding: 8px 16px; border: none; border-radius: 4px; cursor: pointer; }
+    input, textarea { width: 100%; padding: 8px; margin: 6px 0 12px; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#dash">Home</a>
+    <a href="#help">Help Desk</a>
+  </nav>
+
+  <div class="box">
+    <div class="msg">Notice: IWT Practical File Evaluation date announced!</div>
+    <section id="dash">
+      <h2>Welcome, Gourav Kumar</h2>
+      <p>Roll No: 2610990489 | Group: G9</p>
+    </section>
+
+    <section id="help">
+      <h3>Submit a Query</h3>
+      <form onsubmit="event.preventDefault(); document.getElementById('ack').style.display='block';">
+        <label>Subject:</label>
+        <input type="text" required placeholder="Lab attendance query">
+        
+        <label>Message:</label>
+        <textarea rows="3" required placeholder="Type query here..."></textarea>
+        
+        <button type="submit" class="btn">Send Ticket</button>
+      </form>
+      <p id="ack" style="display:none; color: green; margin-top: 10px;">Ticket submitted successfully!</p>
+    </section>
+  </div>
+</body>
+</html>

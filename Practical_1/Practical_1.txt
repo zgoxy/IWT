@@ -1,0 +1,11 @@
+PRACTICAL 1:-
+
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Concepts Covered:
+- Client-Server model (browser requesting data and server responding)
+- HTTP request and response cycle (status codes like 200 and 404)
+- Inspecting network traffic and HTTP headers using Chrome DevTools (Network tab)
+
+
+(No HTML source code is required for this experiment as it is a theoretical and DevTools inspection practical.)

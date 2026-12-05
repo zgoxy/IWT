@@ -1,0 +1,8 @@
+PRACTICAL 3:-
+
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Concepts Covered:
+- Structuring layout using semantic tags (header, nav, section, article, aside, footer)
+- Internal page navigation using bookmark links (href="#id")
+- Organizing department notices and links with unordered lists

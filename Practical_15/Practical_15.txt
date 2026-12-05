@@ -1,0 +1,9 @@
+PRACTICAL 15:-
+
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Concepts Covered:
+- Mobile-first layout styling
+- CSS media queries (@media min-width: 600px)
+- Switching flex container from column on mobile to row on desktop
+- Viewport units (vh) for header sizing

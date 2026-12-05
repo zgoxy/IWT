@@ -1,0 +1,9 @@
+PRACTICAL 14:-
+
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Concepts Covered:
+- Display: flex on the container element
+- Flex properties: flex-direction, flex-wrap, and gap
+- Centering cards with justify-content
+- Dynamic item card sizing using flex: 1 1 200px

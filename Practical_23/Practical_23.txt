@@ -1,0 +1,11 @@
+PRACTICAL 23:-
+
+Aim: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Concepts Covered:
+- Updating content in index.html and committing changes on GitHub
+- Testing for broken links and 404 errors using browser DevTools
+- Verifying code quality on W3C validation tools
+- Checking mobile screen viewports on the live website
+-------------------------------------------------------------------------------
+Practical_23.html (Source code of the static website deployed on GitHub Pages)

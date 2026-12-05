@@ -1,0 +1,9 @@
+PRACTICAL 21:-
+
+Aim: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Concepts Covered:
+- Responsive mobile/tablet testing using DevTools device mode
+- Image optimization using loading="lazy" and explicit dimensions
+- Responsive image grid using CSS Grid (repeat, auto-fit, minmax)
+- Inspecting network load and page speed in the Network tab
